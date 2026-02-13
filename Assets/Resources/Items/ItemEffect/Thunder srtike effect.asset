@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 607e56ca0981c8641acd0fb89c1ac60a, type: 3}
+  m_Name: Thunder srtike effect
+  m_EditorClassIdentifier: 
+  effectDescription: Create Thunder Strike on hit.
+  thunderStrikePrefab: {fileID: 747745382755471935, guid: 35e6dd5921efe924aa6fd7574fb74190, type: 3}
